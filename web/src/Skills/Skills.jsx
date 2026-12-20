@@ -27,7 +27,7 @@ const skills = [
     ],
   },
   {
-    title: "Web Development",
+    title: "Full Stack Development",
     icon: "🌐",
     items: [
       { name: "HTML", percent: 92 },
@@ -48,13 +48,11 @@ const skills = [
     ],
   },
   {
-    title: "Backend & Database",
+    title: "Database",
     icon: "🗄️",
     items: [
       { name: "SQL", percent: 90 },
       { name: "PostgreSQL", percent: 82 },
-      { name: "FastAPI", percent: 85 },
-      { name: "API Integration", percent: 88 },
     ],
   },
   {

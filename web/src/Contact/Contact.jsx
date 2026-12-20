@@ -113,9 +113,9 @@ const Contact = () => {
                 <Mail size={21} />
               </div>
               <div>
-                <small>Email </small>
-                <a href="mailto:your-email@example.com">
-                  your-email@example.com
+                <small>Email : </small>
+                <a href="mailto:aasif.khan.cse@gmail.com">
+                  aasif.khan.cse@gmail.com
                 </a>
               </div>
             </div>
@@ -126,7 +126,7 @@ const Contact = () => {
           <div className="contact-socials">
             {/* GitHub */}
             <a
-              href="https://github.com/AasifKhan5"
+              href="https://github.com/aasifkhancse"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
@@ -148,7 +148,7 @@ const Contact = () => {
 
             {/* LinkedIn */}
             <a
-              href="https://linkedin.com/in/YOUR_LINKEDIN"
+              href="https://linkedin.com/in/aasifkhan05"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
@@ -173,7 +173,7 @@ const Contact = () => {
 
             {/* Email */}
             <a
-              href="mailto:your-email@example.com"
+              href="mailto:aasif.khan.cse@gmail.com"
               aria-label="Email"
             >
               <Mail size={22} />

@@ -74,7 +74,7 @@ function About() {
 
         <div className="goal-card">
           <div className="goal-icon">🎯</div>
-          <div>
+          <div className="goal-content">
             <h2>My Goal</h2>
             <p>
               To become a skilled software engineer and AI
